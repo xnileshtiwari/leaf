@@ -11,9 +11,7 @@
 
 ### Demo (AI Reading + Natural Voice Read-Aloud)
 
-<video src="data/screenshots/leaf-ai-demo.mp4" controls width="100%"></video>
-
-*[Watch demo video with sound](data/screenshots/leaf-ai-demo.mp4)*
+https://github.com/user-attachments/assets/2082cbdb-37ec-4790-8fc3-a3cf81c4caae
 
 ![Leaf Reading View](data/screenshots/theme-light.png)
 
