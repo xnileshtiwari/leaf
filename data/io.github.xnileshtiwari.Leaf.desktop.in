@@ -1,0 +1,16 @@
+[Desktop Entry]
+# Translators: Do NOT translate! The is the application name!
+Name=Leaf
+GenericName=AI E-Book Reader
+Comment=AI-powered e-book reader with natural voice read-aloud
+Categories=Office;Viewer;
+MimeType=application/epub+zip;application/pdf;application/x-mobipocket-ebook;application/vnd.amazon.mobi8-ebook;application/x-fictionbook+xml;application/x-zip-compressed-fb2;application/vnd.comicbook+zip;x-scheme-handler/opds;
+Exec=leaf %U
+Icon=io.github.xnileshtiwari.Leaf
+Terminal=false
+Type=Application
+# Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
+Keywords=Ebook;Book;EPUB;Viewer;Reader;
+# Translators: Do NOT translate or transliterate this text (these are enum types)!
+X-Purism-FormFactor=Workstation;Mobile;
+StartupNotify=true

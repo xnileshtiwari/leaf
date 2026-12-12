@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist gettext-domain="io.github.xnileshtiwari.Leaf">
+  <schema id="io.github.xnileshtiwari.Leaf" path="/io/github/xnileshtiwari/Leaf/">
+    <child schema="io.github.xnileshtiwari.Leaf.window" name="window"/>
+    <child schema="io.github.xnileshtiwari.Leaf.viewer" name="library"/>
+    <child schema="io.github.xnileshtiwari.Leaf.viewer" name="viewer"/>
+    <key name="color-scheme" type="i">
+      <default>0</default>
+    </key>
+  </schema>
+
+  <schema id="io.github.xnileshtiwari.Leaf.window"
+    path="/io/github/xnileshtiwari/Leaf/window/">
+    <key name="default-width" type="i">
+      <default>1200</default>
+    </key>
+    <key name="default-height" type="i">
+      <default>750</default>
+    </key>
+    <key name="maximized" type="b">
+      <default>false</default>
+    </key>
+    <key name="fullscreened" type="b">
+      <default>false</default>
+    </key>
+  </schema>
+
+  <schema id="io.github.xnileshtiwari.Leaf.library"
+    path="/io/github/xnileshtiwari/Leaf/library/">
+    <key name="view-mode" type="s">
+      <default>'grid'</default>
+    </key>
+    <key name="show-covers" type="b">
+      <default>true</default>
+    </key>
+    <key name="cover-size" type="i">
+      <default>256</default>
+    </key>
+  </schema>
+
+  <schema id="io.github.xnileshtiwari.Leaf.viewer"
+    path="/io/github/xnileshtiwari/Leaf/viewer/">
+    <child schema="io.github.xnileshtiwari.Leaf.viewer.view" name="view"/>
+    <child schema="io.github.xnileshtiwari.Leaf.viewer.font" name="font"/>
+    <key name="fold-sidebar" type="b">
+      <default>false</default>
+    </key>
+    <key name="highlight-color" type="s">
+      <default>'yellow'</default>
+    </key>
+    <key name="translate-target-language" type="s">
+        <default>''</default>
+    </key>
+  </schema>
+
+  <schema id="io.github.xnileshtiwari.Leaf.viewer.view"
+    path="/io/github/xnileshtiwari/Leaf/viewer/view/">
+    <key name="brightness" type="d">
+      <default>1</default>
+    </key>
+    <key name="line-height" type="d">
+      <default>1.5</default>
+    </key>
+    <key name="justify" type="b">
+      <default>true</default>
+    </key>
+    <key name="hyphenate" type="b">
+      <default>true</default>
+    </key>
+    <key name="gap" type="d">
+      <default>0.06</default>
+    </key>
+    <key name="max-inline-size" type="u">
+      <default>720</default>
+    </key>
+    <key name="max-block-size" type="u">
+      <default>1440</default>
+    </key>
+    <key name="max-column-count" type="u">
+      <default>2</default>
+    </key>
+    <key name="scrolled" type="b">
+      <default>false</default>
+    </key>
+    <key name="animated" type="b">
+      <default>true</default>
+    </key>
+    <key name="invert" type="b">
+      <default>false</default>
+    </key>
+    <key name="theme" type="s">
+      <default>'default'</default>
+    </key>
+    <key name="autohide-cursor" type="b">
+      <default>false</default>
+    </key>
+    <key name="override-font" type="b">
+      <default>false</default>
+    </key>
+  </schema>
+
+  <schema id="io.github.xnileshtiwari.Leaf.viewer.font"
+    path="/io/github/xnileshtiwari/Leaf/viewer/font/">
+    <key name="serif" type="s">
+      <default>'Serif'</default>
+    </key>
+    <key name="sans-serif" type="s">
+      <default>'Sans'</default>
+    </key>
+    <key name="monospace" type="s">
+      <default>'Monospace'</default>
+    </key>
+    <key name="default" type="u">
+      <default>0</default>
+    </key>
+    <key name="default-size" type="u">
+      <default>16</default>
+    </key>
+    <key name="minimum-size" type="u">
+      <default>0</default>
+    </key>
+  </schema>
+</schemalist>
