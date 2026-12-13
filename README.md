@@ -85,7 +85,7 @@ Then run `leaf` from your terminal or launch **Leaf** from your application menu
 
 1. Open **AI Reading Settings** in Leaf.
 2. Under **Read-Aloud (TTS)**, make sure **Kokoro TTS (Local)** is selected (default) and click **Install**.
-3. Leaf checks your platform (Linux / macOS / Windows), installs or pulls `ghcr.io/remsky/kokoro-fastapi-cpu:latest`, and starts the service.
+3. Leaf checks your platform and installs or pulls `ghcr.io/remsky/kokoro-fastapi-cpu:latest`, and starts the service.
 4. From then on, pressing **Read Aloud** starts Kokoro automatically and quitting Leaf stops it.
 
 ## License & Credits
