@@ -73,49 +73,13 @@ Configure your provider and API key in **AI Reading Settings** (keys are masked 
 
 ## Installation
 
-### Runtime Dependencies
-
-- `gjs` (>= 1.82)
-- `gtk4` (>= 4.12)
-- `libadwaita` (>= 1.8; `gir1.2-adw-1` on Debian/Ubuntu)
-- `webkitgtk-6.0` (`webkitgtk6.0` on Fedora; `gir1.2-webkit-6.0` on Debian/Ubuntu)
-
-#### Optional Dependencies
-
-- **Natural Voice Read-Aloud (Recommended)**: [Docker](https://docs.docker.com/get-docker/) — Leaf can install/pull the Kokoro TTS container for you from **AI Reading Settings → Read-Aloud (TTS) → Install**.
-- **System Fallback TTS**: `speech-dispatcher` and `espeak-ng`
-- **Auto-hyphenation**: e.g. `hyphen-en`
-- **File tracking**: `tracker` (>= 3) and `tracker-miners`
-
-### Clone & Build from Source
-
-No git submodules required — `leaf-js` is bundled directly in the repository.
+Install Leaf on Linux (Arch, Fedora, Debian/Ubuntu, openSUSE) with one command:
 
 ```bash
-git clone https://github.com/xnileshtiwari/leaf.git
-cd leaf
+curl -fsSL https://raw.githubusercontent.com/xnileshtiwari/leaf/main/install.sh | bash
 ```
 
-Build dependencies: `meson` (>= 0.59), `ninja`, `pkg-config`, `gettext`.
-
-```bash
-meson setup _build --prefix ~/.local
-meson compile -C _build
-meson install -C _build
-```
-
-Launch Leaf:
-
-```bash
-~/.local/bin/leaf
-```
-
-#### Run without Installing
-
-```bash
-glib-compile-schemas data
-GSETTINGS_SCHEMA_DIR=data gjs -m src/main.js
-```
+Then run `leaf` from your terminal or launch **Leaf** from your application menu.
 
 ### Natural Voice (Kokoro TTS) Setup
 
