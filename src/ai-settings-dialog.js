@@ -562,12 +562,15 @@ export const AISettingsDialog = GObject.registerClass({
 
             updatingModel = true
             const defaultModel = PROVIDERS[currentProvider]?.defaultModel || ''
+            const defaultDefineModel = PROVIDERS[currentProvider]?.defaultDefineModel || ''
             modelRow.text = defaultModel
+            defineModelRow.text = defaultDefineModel
             updatingModel = false
 
             aiSettings.update({
                 provider: currentProvider,
                 model: defaultModel,
+                defineModel: defaultDefineModel,
             })
         })
 
@@ -577,6 +580,7 @@ export const AISettingsDialog = GObject.registerClass({
         })
 
         defineModelRow.connect('notify::text', () => {
+            if (updatingModel) return
             aiSettings.set('defineModel', defineModelRow.text.trim())
         })
 

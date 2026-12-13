@@ -95,17 +95,17 @@
       <default>false</default>
     </key>
     <key name="override-font" type="b">
-      <default>false</default>
+      <default>true</default>
     </key>
   </schema>
 
   <schema id="io.github.xnileshtiwari.Leaf.viewer.font"
     path="/io/github/xnileshtiwari/Leaf/viewer/font/">
     <key name="serif" type="s">
-      <default>'Serif'</default>
+      <default>'Bookerly'</default>
     </key>
     <key name="sans-serif" type="s">
-      <default>'Sans'</default>
+      <default>'Noto Sans Mono CJK HK'</default>
     </key>
     <key name="monospace" type="s">
       <default>'Monospace'</default>

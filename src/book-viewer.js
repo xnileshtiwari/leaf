@@ -196,8 +196,8 @@ GObject.registerClass({
     #pinchFactor = 1
     #dialogOpened = false
     fontSettings = new FontSettings({
-        'serif': 'Serif 12',
-        'sans-serif': 'Sans 12',
+        'serif': 'Bookerly 12',
+        'sans-serif': 'Noto Sans Mono CJK HK 12',
         'monospace': 'Monospace 12',
         'default': 'serif',
         'default-size': 16,
@@ -213,6 +213,7 @@ GObject.registerClass({
         'max-column-count': 2,
         'scrolled': false,
         'animated': true,
+        'override-font': true,
     })
     constructor(params) {
         super(params)

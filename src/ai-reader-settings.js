@@ -11,8 +11,9 @@ export const PROVIDERS = {
     google: {
         id: 'google',
         label: 'Google Gemini',
-        defaultModel: 'gemini-2.5-flash',
-        models: ['gemini-2.5-flash', 'gemini-2.5-pro', 'gemini-2.5-flash-lite', 'gemini-3-flash-preview'],
+        defaultModel: 'gemini-3.8-flash',
+        defaultDefineModel: 'gemini-3.1-flash-lite',
+        models: ['gemini-3.8-flash', 'gemini-3.1-flash-lite', 'gemini-2.5-flash', 'gemini-2.5-pro', 'gemini-2.5-flash-lite', 'gemini-3-flash-preview'],
     },
     openai: {
         id: 'openai',
@@ -37,8 +38,8 @@ export const PROVIDERS = {
 const DEFAULT_SETTINGS = {
     enabled: false,
     provider: 'google',
-    model: 'gemini-2.5-flash',
-    defineModel: '',
+    model: 'gemini-3.8-flash',
+    defineModel: 'gemini-3.1-flash-lite',
     customBaseUrl: '',
     betterSimplification: true,
     simplificationLevel: 'medium',
