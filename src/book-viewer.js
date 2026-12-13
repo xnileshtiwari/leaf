@@ -199,8 +199,9 @@ GObject.registerClass({
         'serif': 'Bookerly 12',
         'sans-serif': 'Noto Sans Mono CJK HK 12',
         'monospace': 'Monospace 12',
-        'default': 'serif',
+        'default': 0,
         'default-size': 16,
+        'minimum-size': 0,
     })
     viewSettings = new ViewSettings({
         'brightness': 1,
@@ -756,13 +757,19 @@ export const BookViewer = GObject.registerClass({
             // FIXME: check if at end
             'next-section': () => this._view.next().then(() => true),
             'state-changed': (_, state) => {
-                const active = state === 'playing' || state === 'loading'
-                this._tts_play_button.icon_name = active
-                    ? 'media-playback-pause-symbolic'
-                    : 'media-playback-start-symbolic'
-                this._tts_play_button.tooltip_text = active
-                    ? _('Pause Read-Aloud')
-                    : _('Read Aloud')
+                if (state === 'loading') {
+                    this._tts_play_button.child = new Adw.Spinner()
+                    this._tts_play_button.add_css_class('image-button')
+                    this._tts_play_button.tooltip_text = _('Loading Read-Aloud…')
+                } else {
+                    const playing = state === 'playing'
+                    this._tts_play_button.icon_name = playing
+                        ? 'media-playback-pause-symbolic'
+                        : 'media-playback-start-symbolic'
+                    this._tts_play_button.tooltip_text = playing
+                        ? _('Pause Read-Aloud')
+                        : _('Read Aloud')
+                }
             },
             'kokoro-start': () => this.exec('reader.kokoroTTSStart').catch(e => console.error(e)),
             'kokoro-resume': () => this.exec('reader.kokoroTTSResume').catch(e => console.error(e)),

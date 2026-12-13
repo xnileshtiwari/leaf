@@ -650,6 +650,9 @@ export class KokoroTTS {
                     }
                     if (sessionId !== this.#sessionId || signal.aborted) break
 
+                    this.#isBuffering = true
+                    this.#onStateChange?.('loading')
+
                     if (this.#isAIMode) {
                         let nextChunks = []
                         const lang = this.#view?.language?.canonical || 'en'
@@ -711,6 +714,7 @@ export class KokoroTTS {
                         if (ahead >= UNDERRUN_REFILL_SEC) {
                             this.#isBuffering = false
                             if (ctx.state === 'suspended') await ctx.resume()
+                            if (this.#state === 'playing') this.#onStateChange?.('playing')
                         }
                     }
                 })
@@ -722,6 +726,7 @@ export class KokoroTTS {
                 if (startedPlayback && this.#isBuffering && this.#state === 'playing') {
                     this.#isBuffering = false
                     if (ctx.state === 'suspended') await ctx.resume()
+                    if (this.#state === 'playing') this.#onStateChange?.('playing')
                 }
                 this.#nextStartTime += PARAGRAPH_GAP_SEC
             }
@@ -860,6 +865,7 @@ export class KokoroTTS {
             // Underrun protection: suspend instead of playing silence & desyncing
             if (this.#isFetching && !this.#isBuffering && this.#nextStartTime - now < UNDERRUN_LOW_SEC) {
                 this.#isBuffering = true
+                this.#onStateChange?.('loading')
                 this.#audioCtx.suspend().catch(() => {})
             }
 

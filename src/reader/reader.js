@@ -185,8 +185,8 @@ const getHTML = async range => {
 }
 
 const getCSS = ({
-    lineHeight, justify, hyphenate, invert, theme, overrideFont, userStylesheet,
-    mediaActiveClass,
+    lineHeight, justify, hyphenate, invert, theme, overrideFont,
+    fontFamily, fontGeneric, userStylesheet, mediaActiveClass,
 }) => [`
     @namespace epub "http://www.idpf.org/2007/ops";
     @media print {
@@ -295,7 +295,10 @@ const getCSS = ({
         text-align: ${justify ? 'justify' : 'start'};
         hyphens: ${hyphenate ? 'auto' : 'none'};
     }
-    ${overrideFont ? '* { font-family: revert !important }' : ''}
+    ${overrideFont ? (fontFamily
+        ? `html, body, * { font-family: "${fontFamily.replaceAll('"', '\\"')}", ${fontGeneric || 'serif'} !important }
+           code, pre, kbd, samp, tt, code *, pre *, kbd *, samp *, tt * { font-family: revert !important }`
+        : '* { font-family: revert !important }') : ''}
 ` + userStylesheet]
 
 const frameRect = (frame, rect, sx = 1, sy = 1) => {

@@ -1,21 +1,22 @@
 Format: http://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
-Upstream-Name: foliate
-Upstream-Contact: John Factotum <50942278+johnfactotum@users.noreply.github.com>
-Source: https://github.com/johnfactotum/foliate
+Upstream-Name: leaf
+Upstream-Contact: Nilesh Tiwari
+Source: https://github.com/xnileshtiwari/leaf
 
 Files: *
-Copyright: John Factotum
+Copyright: Nilesh Tiwari
+           John Factotum
 License: GPL-3.0+
 
-Files: src/foliate-js/*
+Files: src/leaf-js/*
 Copyright: John Factotum
 License: Expat
 
-Files: src/foliate-js/fflate.js
+Files: src/leaf-js/fflate.js
 Copyright: 2020 Arjun Barrett
 License: Expat
 
-Files: src/foliate-js/zip.js
+Files: src/leaf-js/zip.js
 Copyright: Gildas Lormeau
 License: BSD-3-clause
 

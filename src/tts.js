@@ -1,4 +1,5 @@
 import Gtk from 'gi://Gtk'
+import Adw from 'gi://Adw'
 import GObject from 'gi://GObject'
 import { gettext as _ } from 'gettext'
 
@@ -84,9 +85,14 @@ GObject.registerClass({
     }
     set state(state) {
         this.#state = state
-        this._play_button.icon_name = (state === 'playing' || state === 'loading')
-            ? 'media-playback-pause-symbolic'
-            : 'media-playback-start-symbolic'
+        if (state === 'loading') {
+            this._play_button.child = new Adw.Spinner()
+            this._play_button.add_css_class('image-button')
+        } else {
+            this._play_button.icon_name = state === 'playing'
+                ? 'media-playback-pause-symbolic'
+                : 'media-playback-start-symbolic'
+        }
         this.emit('state-changed', state)
     }
     setExternalState(state) {

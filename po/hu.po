@@ -1,12 +1,12 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
-# This file is distributed under the same license as the com.github.johnfactotum.Foliate package.
+# This file is distributed under the same license as the io.github.xnileshtiwari.Leaf package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: com.github.johnfactotum.Foliate\n"
+"Project-Id-Version: io.github.xnileshtiwari.Leaf\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-11-28 11:04+0800\n"
 "PO-Revision-Date: 2024-11-30 18:00+0800\n"
@@ -124,8 +124,8 @@ msgstr "Mégse"
 msgid "E-Book Files"
 msgstr "E-Book fájlok"
 
-#: src/app.js:399 data/com.github.johnfactotum.Foliate.desktop.in:6
-#: data/com.github.johnfactotum.Foliate.metainfo.xml.in:7
+#: src/app.js:399 data/io.github.xnileshtiwari.Leaf.desktop.in:6
+#: data/io.github.xnileshtiwari.Leaf.metainfo.xml.in:7
 msgid "Read e-books in style"
 msgstr "Olvasson e-könyveket stílusosan"
 
@@ -498,9 +498,9 @@ msgid "URL"
 msgstr "URL"
 
 #. Translators: Do NOT translate! The is the application name!
-#: src/main.js:28 data/com.github.johnfactotum.Foliate.desktop.in:4
-msgid "Foliate"
-msgstr "Foliate"
+#: src/main.js:28 data/io.github.xnileshtiwari.Leaf.desktop.in:4
+msgid "Leaf"
+msgstr "Leaf"
 
 #: src/selection-tools.js:33
 msgid "Dictionary"
@@ -645,7 +645,7 @@ msgid "Import Annotations…"
 msgstr "Feljegyzések importálása..."
 
 #: src/ui/book-viewer.ui:37 src/ui/library.ui:42
-msgid "About Foliate"
+msgid "About Leaf"
 msgstr "Névjegy"
 
 #: src/ui/book-viewer.ui:45
@@ -805,7 +805,7 @@ msgid "Format"
 msgstr "Formátum"
 
 #: src/ui/export-dialog.ui:29
-msgid "Choose “JSON” if you plan on importing annotations back to Foliate"
+msgid "Choose “JSON” if you plan on importing annotations back to Leaf"
 msgstr ""
 "Válassza a “JSON” opciót, ha a későbbiekben szeretné visszaimportálni a "
 "feljegyzéseket a programba"
@@ -1096,106 +1096,106 @@ msgstr "Viselkedés"
 msgid "Reduce Animation"
 msgstr "Animáció csökkentése"
 
-#: data/com.github.johnfactotum.Foliate.desktop.in:5
+#: data/io.github.xnileshtiwari.Leaf.desktop.in:5
 msgid "E-Book Viewer"
 msgstr "E-book olvasó"
 
 #. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
-#: data/com.github.johnfactotum.Foliate.desktop.in:14
+#: data/io.github.xnileshtiwari.Leaf.desktop.in:14
 msgid "Ebook;Book;EPUB;Viewer;Reader;"
 msgstr "E-Book;Könyv;EPUB;Olvasó;Reader;"
 
-#: data/com.github.johnfactotum.Foliate.metainfo.xml.in:10
+#: data/io.github.xnileshtiwari.Leaf.metainfo.xml.in:10
 msgid ""
-"Discover a new chapter in reading with Foliate, the modern e-book reader "
+"Discover a new chapter in reading with Leaf, the modern e-book reader "
 "tailored for GNOME. Immerse yourself in a distraction-free interface, with "
 "customization features designed to match your unique preferences."
 msgstr ""
-"Nyisson új fejezetet az olvasásban a Foliate segítségével, a modern e-"
+"Nyisson új fejezetet az olvasásban a Leaf segítségével, a modern e-"
 "book olvasóval, melyet a GNOME felülethez igazítottunk. Merüljön el az "
 "olvasásban egy letisztult és személyre szabható felület segítségével, amelyet "
 "úgy terveztek, hogy igazodjon az Ön egyéni igényeihez."
 
-#: data/com.github.johnfactotum.Foliate.metainfo.xml.in:11
+#: data/io.github.xnileshtiwari.Leaf.metainfo.xml.in:11
 msgid "Features include:"
 msgstr "Legfontosabb jellemzők:"
 
-#: data/com.github.johnfactotum.Foliate.metainfo.xml.in:13
+#: data/io.github.xnileshtiwari.Leaf.metainfo.xml.in:13
 msgid "Open EPUB, Mobipocket, Kindle, FB2, CBZ, and PDF files"
 msgstr "EPUB, Mobipocket, Kindle, FB2, CBZ és PDF formátumok megnyitása"
 
-#: data/com.github.johnfactotum.Foliate.metainfo.xml.in:14
+#: data/io.github.xnileshtiwari.Leaf.metainfo.xml.in:14
 msgid "Paginated mode and scrolled mode"
 msgstr "Oldalankénti valamint folyamatos megjelenítési mód"
 
-#: data/com.github.johnfactotum.Foliate.metainfo.xml.in:15
+#: data/io.github.xnileshtiwari.Leaf.metainfo.xml.in:15
 msgid "Customize font and line-spacing"
 msgstr "Személyre szabható betű - és sorköz"
 
-#: data/com.github.johnfactotum.Foliate.metainfo.xml.in:16
+#: data/io.github.xnileshtiwari.Leaf.metainfo.xml.in:16
 msgid "Light, sepia, dark, and invert mode"
 msgstr "Világos, szépia, sötét és invertált megjelenítési módok"
 
-#: data/com.github.johnfactotum.Foliate.metainfo.xml.in:17
+#: data/io.github.xnileshtiwari.Leaf.metainfo.xml.in:17
 msgid "Reading progress slider with chapter marks"
 msgstr "Olvasási folyamatsáv, fejezetjelzőkkel"
 
-#: data/com.github.johnfactotum.Foliate.metainfo.xml.in:18
+#: data/io.github.xnileshtiwari.Leaf.metainfo.xml.in:18
 msgid "Bookmarks and annotations"
 msgstr "Könyjelzők és feljegyzések"
 
-#: data/com.github.johnfactotum.Foliate.metainfo.xml.in:19
+#: data/io.github.xnileshtiwari.Leaf.metainfo.xml.in:19
 msgid "Find in book"
 msgstr "Keresés a könyvben"
 
-#: data/com.github.johnfactotum.Foliate.metainfo.xml.in:20
+#: data/io.github.xnileshtiwari.Leaf.metainfo.xml.in:20
 msgid "Quick dictionary lookup"
 msgstr "Gyors keresés a szótárban"
 
-#: data/com.github.johnfactotum.Foliate.metainfo.xml.in:55
+#: data/io.github.xnileshtiwari.Leaf.metainfo.xml.in:55
 msgid "Fixed end of chapter cut off when chapter starts with page break"
 msgstr "Javított fejezet megjelenítés abban az esetben, ha a fejezet sortöréssel kezdődik"
 
-#: data/com.github.johnfactotum.Foliate.metainfo.xml.in:56
+#: data/io.github.xnileshtiwari.Leaf.metainfo.xml.in:56
 msgid "Fixed incorrect text wrapping in tables"
 msgstr "Javított szövegelrendezés a táblázatokon belül"
 
-#: data/com.github.johnfactotum.Foliate.metainfo.xml.in:57
+#: data/io.github.xnileshtiwari.Leaf.metainfo.xml.in:57
 msgid "Fixed a performance issue with OPDS catalogs"
 msgstr "Javításra került az OPDS katalógusoknál fellépő teljesítményprobléma"
 
-#: data/com.github.johnfactotum.Foliate.metainfo.xml.in:64
+#: data/io.github.xnileshtiwari.Leaf.metainfo.xml.in:64
 msgid "Added support for OPDS catalogs, now with support for OPDS 2.0"
 msgstr "OPDS katalógusok támogatása (mostantól az OPDS 2.0 is támogatott)"
 
-#: data/com.github.johnfactotum.Foliate.metainfo.xml.in:65
+#: data/io.github.xnileshtiwari.Leaf.metainfo.xml.in:65
 #, fuzzy
 msgid "Added option to override publisher font"
 msgstr "A beépített betűtípus felülírása"
 
-#: data/com.github.johnfactotum.Foliate.metainfo.xml.in:66
+#: data/io.github.xnileshtiwari.Leaf.metainfo.xml.in:66
 msgid "Added option to reduce animation"
 msgstr "Csökkenthető programanimáció"
 
-#: data/com.github.johnfactotum.Foliate.metainfo.xml.in:67
+#: data/io.github.xnileshtiwari.Leaf.metainfo.xml.in:67
 msgid "Added support for JPEG XL in CBZ"
 msgstr "A CBZ fájlokban elhelyezett JPEG XL elemek támogatása"
 
-#: data/com.github.johnfactotum.Foliate.metainfo.xml.in:68
+#: data/io.github.xnileshtiwari.Leaf.metainfo.xml.in:68
 msgid "Fixed getting file from Tracker in Flatpak"
 msgstr "A Trackerből történő fájl megnyitás javításra került a Flatpak csomagban"
 
-#: data/com.github.johnfactotum.Foliate.metainfo.xml.in:69
+#: data/io.github.xnileshtiwari.Leaf.metainfo.xml.in:69
 msgid "Fixed parsing of non-year-only first-century and BCE dates"
 msgstr "Dátumfeldolgozással kapcsolatos hibák javítása"
 
-#: data/com.github.johnfactotum.Foliate.metainfo.xml.in:76
+#: data/io.github.xnileshtiwari.Leaf.metainfo.xml.in:76
 msgid ""
-"Foliate has been rewritten from scratch with a new e-book rendering library "
+"Leaf has been rewritten from scratch with a new e-book rendering library "
 "and the latest platform libraries, GTK 4 and Libadwaita, with refreshed UI "
 "and improved performance."
 msgstr ""
-"A Foliate alapjaiban került újraírásra, az e-book feldolgozó motor "
+"A Leaf alapjaiban került újraírásra, az e-book feldolgozó motor "
 "megújításával,valamint a legfrissebb platform modulokkal (GTK 4 és "
 "Libadwita) továbbá egy felfrissített felhasználói felülettel,és jobb "
 "teljesítménnyel."

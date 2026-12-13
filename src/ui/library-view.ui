@@ -17,7 +17,7 @@
       <property name="child">
         <object class="AdwStatusPage">
           <property name="vexpand">true</property>
-          <property name="icon-name">com.github.johnfactotum.Foliate-symbolic</property>
+          <property name="icon-name">io.github.xnileshtiwari.Leaf-symbolic</property>
           <property name="title" translatable="yes">No Books Yet</property>
           <property name="description" translatable="yes">Open a book to start reading</property>
           <child>
